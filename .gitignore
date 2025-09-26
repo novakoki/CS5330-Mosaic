@@ -1,0 +1,9 @@
+*.jpg
+*.png
+*.zip
+*.tar.gz
+*.csv
+data/
+twemoji-14.0.2/
+__pycache__/
+*.pkl
